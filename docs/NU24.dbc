@@ -1,0 +1,1069 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PRE ORION CEN DEN PEN TMP CHG DCDC CANAMONS LVD INV EXP REN MOTEC BATRIUM CHARGER_PCB CHARGER
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ RR_SHOCK : 48|16@1+ (0.1,-100) [-3275|3275] "mm" Vector__XXX
+ SG_ RL_SHOCK : 32|16@1+ (0.1,-100) [-3275|3275] "mm" Vector__XXX
+ SG_ RL_SHOCK : 0|16@1+ (0.1,-100) [-3275|3275] "mm" Vector__XXX
+ SG_ RR_SHOCK : 32|16@1+ (0.1,-100) [-3275|3275] "mm" Vector__XXX
+ SG_ RL_WSS : 0|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+ SG_ RR_WSS : 32|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+ SG_ MOTEC_PAGE : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ MOTEC_ENCODER : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 10 APPS_OUT_RAW: 1 PEN
+ SG_ APPS_OUT_RAW : 0|8@1+ (0.470588,0) [0|120] "%"  DEN
+
+BO_ 512 APPS_PLAUS: 1 PEN
+ SG_ APPS_PLAUS : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 533 APPS_TRAIL: 1 PEN
+ SG_ APPS_TRAIL : 0|1@1+ (1,0) [0|1] "Good/Bad"  DEN
+
+BO_ 14 BRKPRS_F: 1 PEN
+ SG_ BRKPRS_F : 0|8@1+ (8,0) [0|2000] "PSI" Vector__XXX
+
+BO_ 15 BRKPRS_R: 1 PEN
+ SG_ BRKPRS_R : 0|8@1+ (8,0) [0|2000] "PSI" Vector__XXX
+
+BO_ 9 BRK_SIG: 1 PEN
+ SG_ BRK_SIG : 0|1@1+ (1,0) [0|1] "Good/Bad"  DEN
+
+BO_ 517 BSPD_PRESSURE_THRESH: 1 PEN
+ SG_ BSPD_PRESSURE_THRESH : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 518 BSPD_PRESSURE_OCSC: 1 PEN
+ SG_ BSPD_PRESSURE_OCSC : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 519 RTD_BUTTON: 1 DEN
+ SG_ RTD_BUTTON : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 536 MOTEC_BUTTON: 7 DEN
+ SG_ MOTEC_BUTTON : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ MOTEC_ENCODER : 8|16@1- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ MOTEC_ENC_SW : 24|8@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ MOTEC_MENU_ITEM : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ MOTEC_MENU_EDIT : 40|8@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ MOTEC_MENU_VALUE : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 11 APPS_OUT_GATED: 1 PEN
+ SG_ APPS_OUT_GATED : 0|8@1+ (0.4,0) [0|100] "%" Vector__XXX
+
+BO_ 522 RTD_STATE: 1 DEN
+ SG_ RTD_STATE : 0|1@1+ (1,0) [0|1] "Good/Bad"  DEN
+
+BO_ 524 BSPD_OKHS: 1 CEN
+ SG_ BSPD_OKHS : 0|1@1+ (1,0) [0|1] "Good/Bad"  DEN
+
+BO_ 525 IMD_OKHS: 1 CEN
+ SG_ IMD_OKHS : 0|1@1+ (1,0) [0|1] "Good/Bad"  DEN
+
+BO_ 526 PRECHARGE_OKHS: 1 CEN
+ SG_ PRECHARGE_OKHS : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 527 DISCHARGE_OKHS: 1 CEN
+ SG_ DISCHARGE_OKHS : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 528 BMS_OKHS: 1 CEN
+ SG_ BMS_OKHS : 0|1@1+ (1,0) [0|1] "Good/Bad"  DEN
+
+BO_ 532 TS_STATE: 1 PRE
+ SG_ TS_STATE : 0|1@1+ (1,0) [0|1] "Good/Bad"  DEN
+
+BO_ 264 FAN_SPD_ACC: 1 LVD
+ SG_ FAN_SPD_ACC : 0|8@1+ (0.4,0) [0|100] "%" Vector__XXX
+
+BO_ 275 MIN_CELL_VOLT: 2 ORION
+ SG_ MIN_CELL_VOLT : 0|16@1+ (0.0001,0) [0|5] "V" Vector__XXX
+
+BO_ 276 MAX_CELL_VOLT: 2 ORION
+ SG_ MAX_CELL_VOLT : 0|16@1+ (0.0001,0) [0|5] "V" Vector__XXX
+
+BO_ 277 MIN_CELL_VOLT_IND: 1 ORION
+ SG_ MIN_CELL_VOLT_IND : 0|8@1+ (1,0) [0|96] "" Vector__XXX
+
+BO_ 278 MIN_SEG_TEMP: 1 TMP
+ SG_ MIN_SEG_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 279 MAX_SEG_TEMP: 1 TMP
+ SG_ MAX_SEG_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 280 MAX_SEG_TEMP_IND: 1 TMP
+ SG_ MAX_SEG_TEMP_IND : 0|8@1+ (1,0) [0|96] "" Vector__XXX
+
+BO_ 281 V_PACK: 2 ORION
+ SG_ V_PACK : 0|16@1+ (0.1,0) [0|450] "V" Vector__XXX
+
+BO_ 282 I_PACK: 2 ORION
+ SG_ I_PACK : 0|16@1- (0.1,0) [0|300] "A" Vector__XXX
+
+BO_ 283 SOC: 1 ORION
+ SG_ SOC : 0|8@1+ (0.5,0) [0|100] "%"  DEN
+
+BO_ 284 TEMP_OKHS: 1 TMP
+ SG_ TEMP_OKHS : 0|1@1+ (1,0) [0|1] "Good/Bad"  ORION
+
+BO_ 540 PDOC_OKHS: 1 CEN
+ SG_ PDOC_OKHS : 0|1@1+ (1,0) [0|1] "Good/Bad"  DEN
+
+BO_ 20 HB_PEN: 1 PEN
+ SG_ HB_PEN : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 21 HB_DEN: 1 DEN
+ SG_ HB_DEN : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 23 HB_CEN: 1 CEN
+ SG_ HB_CEN : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 24 HB_PRE: 1 PRE
+ SG_ HB_PRE : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 26 HB_CHG: 1 TMP
+ SG_ HB_CHG : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 285 AVG_SEG_TEMP: 1 LVD
+ SG_ AVG_SEG_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 12 TPS1_SCALED: 1 PEN
+ SG_ TPS1_SCALED : 0|8@1+ (0.4,0) [0|100] "%" Vector__XXX
+
+BO_ 13 TPS2_SCALED: 1 PEN
+ SG_ TPS2_SCALED : 0|8@1+ (0.4,0) [0|100] "%" Vector__XXX
+
+BO_ 542 BSPD_CURRENT_THRESH: 1 CEN
+ SG_ BSPD_CURRENT_THRESH : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 541 BSPD_CURRENT_OCSC: 1 CEN
+ SG_ BSPD_CURRENT_OCSC : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 250 CHARGE: 1 CHG
+ SG_ CHARGE : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 251 CHARGE_ACK: 1 PRE
+ SG_ CHARGE_ACK : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 305 I_CEN: 2 CEN
+ SG_ I_CEN : 0|16@1- (0.8,0) [-100|200] "A" Vector__XXX
+
+BO_ 1001 HB_SEG1: 1 CANAMONS
+ SG_ HB_SEG1 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1002 HB_SEG2: 1 CANAMONS
+ SG_ HB_SEG2 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1003 HB_SEG3: 1 CANAMONS
+ SG_ HB_SEG3 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1004 HB_SEG4: 1 CANAMONS
+ SG_ HB_SEG4 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1005 HB_SEG5: 1 CANAMONS
+ SG_ HB_SEG5 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1006 HB_SEG6: 1 CANAMONS
+ SG_ HB_SEG6 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1007 HB_SEG7: 1 CANAMONS
+ SG_ HB_SEG7 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1008 HB_SEG8: 1 CANAMONS
+ SG_ HB_SEG8 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1009 HB_SEG9: 1 CANAMONS
+ SG_ HB_SEG9 : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 27 HB_LVD: 1 LVD
+ SG_ HB_LVD : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 2550173648 DCDC_COMMAND: 1 CEN
+ SG_ DCDC_COMMAND : 0|2@1+ (1,0) [0|2] "On/Off" Vector__XXX
+
+BO_ 249 LV_POWER_STATUS: 1 CEN
+ SG_ LV_POWER_STATUS : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 1111 TEMP_SEG1A: 8 CANAMONS
+ SG_ TEMP_SEG1CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG1CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG1CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG1CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG1CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG1CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG1CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG1CELL1 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1112 TEMP_SEG1B: 2 CANAMONS
+ SG_ TEMP_SEG1CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG1CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1121 TEMP_SEG2A: 8 CANAMONS
+ SG_ TEMP_SEG2CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG2CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG2CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG2CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG2CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG2CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG2CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG2CELL1 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1122 TEMP_SEG2B: 2 CANAMONS
+ SG_ TEMP_SEG2CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG2CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1131 TEMP_SEG3A: 8 CANAMONS
+ SG_ TEMP_SEG3CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG3CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG3CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG3CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG3CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG3CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG3CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG3CELL1 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1132 TEMP_SEG3B: 2 CANAMONS
+ SG_ TEMP_SEG3CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG3CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1141 TEMP_SEG4A: 8 CANAMONS
+ SG_ TEMP_SEG4CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG4CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG4CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG4CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG4CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG4CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG4CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG4CELL1 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1142 TEMP_SEG4B: 2 CANAMONS
+ SG_ TEMP_SEG4CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG4CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1151 TEMP_SEG5A: 8 CANAMONS
+ SG_ TEMP_SEG5CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG5CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG5CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG5CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG5CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG5CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG5CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG5CELL1 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1152 TEMP_SEG5B: 2 CANAMONS
+ SG_ TEMP_SEG5CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG5CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1161 TEMP_SEG6A: 8 CANAMONS
+ SG_ TEMP_SEG6CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG6CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG6CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG6CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG6CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG6CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG6CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG6CELL1 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1162 TEMP_SEG6B: 2 CANAMONS
+ SG_ TEMP_SEG6CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG6CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1171 TEMP_SEG7A: 8 CANAMONS
+ SG_ TEMP_SEG7CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG7CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG7CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG7CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG7CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG7CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG7CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1172 TEMP_SEG7B: 2 CANAMONS
+ SG_ TEMP_SEG7CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG7CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1181 TEMP_SEG8A: 8 CANAMONS
+ SG_ TEMP_SEG8CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG8CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG8CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG8CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG8CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG8CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG8CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG8CELL1 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1182 TEMP_SEG8B: 2 CANAMONS
+ SG_ TEMP_SEG8CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG8CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1191 TEMP_SEG9A: 8 CANAMONS
+ SG_ TEMP_SEG9CELL8 : 56|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG9CELL7 : 48|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG9CELL6 : 40|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG9CELL5 : 32|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG9CELL4 : 24|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG9CELL3 : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG9CELL2 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG9CELL1 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1192 TEMP_SEG9B: 2 CANAMONS
+ SG_ TEMP_SEG9CELL10 : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ TEMP_SEG9CELL9 : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1211 MAXMINAVG_SEG1: 5 CANAMONS
+ SG_ NBADCELLS_SEG1 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG1_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG1_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG1_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG1_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1212 MAXMINAVG_SEG2: 5 CANAMONS
+ SG_ NBADCELLS_SEG2 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG2_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG2_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG2_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG2_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1213 MAXMINAVG_SEG3: 5 CANAMONS
+ SG_ NBADCELLS_SEG3 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG3_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG3_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG3_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG3_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1214 MAXMINAVG_SEG4: 5 CANAMONS
+ SG_ NBADCELLS_SEG4 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG4_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG4_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG4_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG4_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1215 MAXMINAVG_SEG5: 5 CANAMONS
+ SG_ NBADCELLS_SEG5 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG5_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG5_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG5_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG5_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1216 MAXMINAVG_SEG6: 5 CANAMONS
+ SG_ NBADCELLS_SEG6 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG6_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG6_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG6_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG6_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1217 MAXMINAVG_SEG7: 5 CANAMONS
+ SG_ NBADCELLS_SEG7 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG7_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG7_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG7_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG7_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1218 MAXMINAVG_SEG8: 5 CANAMONS
+ SG_ NBADCELLS_SEG8 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG8_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG8_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG8_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG8_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 1219 MAXMINAVG_SEG9: 5 CANAMONS
+ SG_ NBADCELLS_SEG9 : 32|8@1+ (1,0) [0|10] "" Vector__XXX
+ SG_ MAX_SEG9_TEMP_IND : 24|8@1+ (1,0) [0|96] "" Vector__XXX
+ SG_ AVG_SEG9_TEMP : 16|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MIN_SEG9_TEMP : 8|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+ SG_ MAX_SEG9_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 2550255759 DCDC_DATA: 8 DCDC
+ SG_ DCDC_TEMP : 63|8@0- (1,-60) [-60|195] "C" Vector__XXX
+ SG_ DCDC_WARM_TEMP : 40|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_OVER_TEMP : 41|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_OVER_VOL_INPUT : 42|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_LOW_VOL_INPUT : 43|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_OVER_VOL_OUTPUT : 44|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_LOW_VOL_OUTPUT : 45|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_OVER_CUR_OUTPUT : 46|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_READY : 32|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_STATUS : 33|1@0+ (1,0) [0|1] "Off/On" Vector__XXX
+ SG_ DCDC_HARD_FAULT : 34|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_ERR_CAN : 35|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_FAN_CON : 36|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_STOP_ERROR : 37|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_WATER_CON : 38|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_HVIL_ERR : 39|1@0+ (1,0) [0|1] "Good/Bad" Vector__XXX
+ SG_ DCDC_CURRENT : 23|16@0+ (0.1,0) [0|100] "A" Vector__XXX
+ SG_ DCDC_VOLTAGE : 7|16@0+ (0.1,0) [0|100] "V" Vector__XXX
+
+BO_ 173 M173_Modulation_And_Flux_Info: 8 INV
+ SG_ INV_Iq_Command : 48|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+ SG_ INV_Id_Command : 32|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+ SG_ INV_Flux_Weakening_Output : 16|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+ SG_ INV_Modulation_Index : 0|16@1- (0.0001,0) [-3.2768|3.2767] "" Vector__XXX
+
+BO_ 172 M172_Torque_And_Timer_Info: 8 INV
+ SG_ INV_Power_On_Timer : 32|32@1+ (0.003,0) [0|12884800] "time:second" Vector__XXX
+ SG_ INV_Torque_Feedback : 16|16@1- (0.1,0) [-3276.8|3276.7] "torque:N.m" Vector__XXX
+ SG_ INV_Commanded_Torque : 0|16@1- (0.1,0) [-3276.8|3276.7] "torque:N.m" Vector__XXX
+
+BO_ 194 M194_Read_Write_Param_Response: 8 INV
+ SG_ INV_Parameter_Response_Data : 32|16@1- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ INV_Parameter_Response_Write_OK : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Parameter_Response_Addr : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 193 M193_Read_Write_Param_Command: 8 PEN
+ SG_ VCU_INV_Parameter_Data : 32|16@1- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ VCU_INV_Parameter_RW_Command : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCU_INV_Parameter_Address : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 192 M192_Command_Message: 8 PEN
+ SG_ VCU_INV_Torque_Limit_Command : 48|16@1- (0.1,0) [-3276.8|3276.7] "torque:N.m" Vector__XXX
+ SG_ VCU_INV_Rolling_Counter : 44|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ VCU_INV_Speed_Mode_Enable : 42|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCU_INV_Inverter_Discharge : 41|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCU_INV_Inverter_Enable : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCU_INV_Direction_Command : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCU_INV_Speed_Command : 16|16@1- (1,0) [-32768|32767] "angular_speed:rpm" Vector__XXX
+ SG_ VCU_INV_Torque_Command : 0|16@1- (0.1,0) [-3276.8|3276.7] "torque:N.m" Vector__XXX
+
+BO_ 171 M171_Fault_Codes: 8 INV
+ SG_ INV_Run_Fault_Hi : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_Run_Fault_Lo : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_Post_Fault_Hi : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_Post_Fault_Lo : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 170 M170_Internal_States: 8 INV
+ SG_ INV_Limit_Stall_Burst_Model : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Limit_Coolant_Derating : 62|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Low_Speed_Limiting : 61|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Limit_Hot_Spot : 60|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Limit_Max_Speed : 59|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_BMS_Torque_Limiting : 58|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_BMS_Active : 57|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Direction_Command : 56|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Inverter_Enable_Lockout : 55|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Key_Switch_Start_Status : 54|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Burst_Model_Mode : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Inverter_Enable_State : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Rolling_Counter : 44|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ INV_Inverter_Command_Mode : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Inverter_Discharge_State : 37|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ INV_Self_Sensing_Assist_Enable : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Inverter_Run_Mode : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Relay_6_Status : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Relay_5_Status : 28|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Relay_4_Status : 27|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Relay_3_Status : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Relay_2_Status : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Relay_1_Status : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Inverter_State : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ INV_PWM_Frequency : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ INV_VSM_State : 0|8@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 169 M169_Internal_Voltages: 8 INV
+ SG_ INV_Ref_Voltage_12_0 : 48|16@1- (0.01,0) [-327.68|327.67] "voltage:V" Vector__XXX
+ SG_ INV_Ref_Voltage_5_0 : 32|16@1- (0.01,0) [-327.68|327.67] "voltage:V" Vector__XXX
+ SG_ INV_Ref_Voltage_2_5 : 16|16@1- (0.01,0) [-327.68|327.67] "voltage:V" Vector__XXX
+ SG_ INV_Ref_Voltage_1_5 : 0|16@1- (0.01,0) [-327.68|327.67] "voltage:V" Vector__XXX
+
+BO_ 168 M168_Flux_ID_IQ_Info: 8 INV
+ SG_ INV_Iq : 48|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+ SG_ INV_Id : 32|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+ SG_ INV_Vq_ff : 16|16@1- (0.1,0) [-3276.7|3276.7] "voltage:V" Vector__XXX
+ SG_ INV_Vd_ff : 0|16@1- (0.1,0) [-3276.7|3276.7] "voltage:V" Vector__XXX
+
+BO_ 167 M167_Voltage_Info: 8 INV
+ SG_ INV_VBC_Vq_Voltage : 48|16@1- (0.1,0) [-3276.8|3276.7] "voltage:V" Vector__XXX
+ SG_ INV_VAB_Vd_Voltage : 32|16@1- (0.1,0) [-3276.8|3276.7] "voltage:V" Vector__XXX
+ SG_ INV_Output_Voltage : 16|16@1- (0.1,0) [-3276.8|3276.7] "voltage:V" Vector__XXX
+ SG_ INV_DC_Bus_Voltage : 0|16@1- (0.1,0) [-3276.8|3276.7] "voltage:V" Vector__XXX
+
+BO_ 166 M166_Current_Info: 8 INV
+ SG_ INV_DC_Bus_Current : 48|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+ SG_ INV_Phase_C_Current : 32|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+ SG_ INV_Phase_B_Current : 16|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+ SG_ INV_Phase_A_Current : 0|16@1- (0.1,0) [-3276.8|3276.7] "current:A" Vector__XXX
+
+BO_ 165 M165_Motor_Position_Info: 8 INV
+ SG_ INV_Delta_Resolver_Filtered : 48|16@1- (0.1,0) [-3276.8|3276.7] "angle:deg" Vector__XXX
+ SG_ INV_Electrical_Output_Frequency : 32|16@1- (0.1,0) [-3276.8|3276.7] "frequency:Hz" Vector__XXX
+ SG_ INV_Motor_Speed : 16|16@1- (1,0) [-32768|32767] "angular_speed:rpm" Vector__XXX
+ SG_ INV_Motor_Angle_Electrical : 0|16@1+ (0.1,0) [0|6553.5] "angle:deg" Vector__XXX
+
+BO_ 164 M164_Digital_Input_Status: 8 INV
+ SG_ INV_Digital_Input_8 : 56|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Digital_Input_7 : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Digital_Input_6 : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Digital_Input_5 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Digital_Input_4 : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Digital_Input_3 : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Digital_Input_2 : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ INV_Digital_Input_1 : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 163 M163_Analog_Input_Voltages: 8 INV
+ SG_ INV_Analog_Input_6 : 52|10@1+ (0.01,0) [0|10.23] "voltage:V" Vector__XXX
+ SG_ INV_Analog_Input_5 : 42|10@1+ (0.01,0) [0|10.23] "voltage:V" Vector__XXX
+ SG_ INV_Analog_Input_4 : 32|10@1+ (0.01,0) [0|10.23] "voltage:V" Vector__XXX
+ SG_ INV_Analog_Input_3 : 20|10@1+ (0.01,0) [0|10.23] "voltage:V" Vector__XXX
+ SG_ INV_Analog_Input_2 : 10|10@1+ (0.01,0) [0|10.23] "voltage:V" Vector__XXX
+ SG_ INV_Analog_Input_1 : 0|10@1+ (0.01,0) [0|10.23] "voltage:V" Vector__XXX
+
+BO_ 162 M162_Temperature_Set_3: 8 INV
+ SG_ INV_Torque_Shudder : 48|16@1- (0.1,0) [-3276.8|3276.7] "torque:N.m" Vector__XXX
+ SG_ INV_Motor_Temp : 32|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+ SG_ INV_Hot_Spot_Temp : 16|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+ SG_ INV_Coolant_Temp : 0|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+
+BO_ 161 M161_Temperature_Set_2: 8 INV
+ SG_ INV_Stall_Burst_Model_Temp : 48|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+ SG_ INV_RTD2_Temperature : 32|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+ SG_ INV_RTD1_Temperature : 16|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+ SG_ INV_Control_Board_Temp : 0|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+
+BO_ 160 M160_Temperature_Set_1: 8 INV
+ SG_ INV_Gate_Driver_Board_Temp : 48|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+ SG_ INV_Module_C_Temp : 32|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+ SG_ INV_Module_B_Temp : 16|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+ SG_ INV_Module_A_Temp : 0|16@1- (0.1,0) [-3276.8|3276.7] "temperature:C" Vector__XXX
+
+BO_ 174 M174_Firmware_Info: 8 INV
+ SG_ INV_DateCode_YYYY : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_DateCode_MMDD : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_SW_Version : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_Project_Code_EEP_Ver : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 175 M175_Diag_Data_Message: 8 INV
+ SG_ INV_Diag_Run_Faults_Hi m5 : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_Diag_Vqs_Cmd m4 : 48|16@1- (0.1,0) [-1000|1000] "voltage:V" Vector__XXX
+ SG_ INV_Diag_FW_Output m3 : 48|16@1- (0.1,0) [-2000|2000] "current:A" Vector__XXX
+ SG_ INV_Diag_Iq_cmd m2 : 48|16@1- (0.1,0) [-2000|2000] "current:A" Vector__XXX
+ SG_ INV_Diag_Ib m1 : 48|16@1- (0.1,0) [-2000|2000] "current:A" Vector__XXX
+ SG_ INV_Diag_Sin_Used m0 : 48|16@1- (1,0) [-5|5] "voltage:V" Vector__XXX
+ SG_ INV_Diag_Run_Faults_Lo m5 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_Diag_Vd_Cmd m4 : 32|16@1- (0.1,0) [-1000|1000] "voltage:V" Vector__XXX
+ SG_ INV_Diag_Mod_Index m3 : 32|16@1- (0.0001,0) [0|2] "" Vector__XXX
+ SG_ INV_Diag_Vdc m2 : 32|16@1- (0.1,0) [0|1000] "voltage:V" Vector__XXX
+ SG_ INV_Diag_Ia m1 : 32|16@1- (0.1,0) [-2000|2000] "current:A" Vector__XXX
+ SG_ INV_Diag_Gamma_Observer m0 : 32|16@1- (0.1,0) [0|360] "angle:deg" Vector__XXX
+ SG_ INV_Diag_PWM_Freq m5 : 16|16@1+ (1,0) [0|24] "frequency:kHz" Vector__XXX
+ SG_ INV_Diag_Vq_Cmd m4 : 16|16@1- (0.1,0) [-1000|1000] "voltage:V" Vector__XXX
+ SG_ INV_Diag_Id_cmd m3 : 16|16@1- (0.1,0) [-2000|2000] "current:A" Vector__XXX
+ SG_ INV_Diag_Ic m2 : 16|16@1- (0.1,0) [-2000|2000] "current:A" Vector__XXX
+ SG_ INV_Diag_Cos_Used m1 : 16|16@1- (1,0) [-5|5] "voltage:V" Vector__XXX
+ SG_ INV_Diag_Gamma_Resolver m0 : 16|16@1- (0.1,0) [0|360] "angle:deg" Vector__XXX
+ SG_ INV_Diag_Segment M : 8|8@1+ (1,0) [0|5] "" Vector__XXX
+ SG_ INV_Diag_Record : 0|8@1+ (1,0) [0|160] "" Vector__XXX
+
+BO_ 514 BMS_Current_Limit: 8 ORION
+ SG_ BMS_Max_Charge_Current : 16|16@1+ (1,0) [0|1000] "current:A" Vector__XXX
+ SG_ BMS_Max_Discharge_Current : 0|16@1+ (1,0) [0|1000] "current:A" Vector__XXX
+
+BO_ 176 M176_Fast_Info: 8 INV
+ SG_ INV_Fast_DC_Bus_Voltage : 48|16@1- (0.1,0) [-3276.8|3276.7] "voltage:V" Vector__XXX
+ SG_ INV_Fast_Motor_Speed : 32|16@1- (1,0) [-32768|32767] "angular_speed:rpm" Vector__XXX
+ SG_ INV_Fast_Torque_Feedback : 16|16@1- (0.1,0) [-3276.8|3276.7] "torque:N.m" Vector__XXX
+ SG_ INV_Fast_Torque_Command : 0|16@1- (0.1,0) [-3276.8|32767.7] "torque:N.m" Vector__XXX
+
+BO_ 177 M177_Torque_Capability: 8 INV
+ SG_ INV_Torque_Capability : 0|16@1+ (0.1,0) [0|6553.6] "torque:N.m" Vector__XXX
+
+BO_ 800 SD_BOTS: 1 PEN
+ SG_ SD_BOTS : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 802 SD_INERTIA: 1 DEN
+ SG_ SD_INERTIA : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 801 SD_ESTOP_DASH: 1 DEN
+ SG_ SD_ESTOP_DASH : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 803 SD_UEN: 1 CEN
+ SG_ SD_UEN : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 804 SD_HFR: 1 CEN
+ SG_ SD_HFR : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 805 SD_TSMS: 1 CEN
+ SG_ SD_TSMS : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 274 SEGS_PRESENT_OKHS: 1 LVD
+ SG_ SEGS_PRESENT_OKHS : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 28 HB_EXP: 1 EXP
+ SG_ HB_EXP : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 620 STEER_ANGLE: 2 EXP
+ SG_ STEER_ANGLE : 0|16@1- (0.1,0) [-3275|3275] "deg" Vector__XXX
+
+BO_ 900 DTC1: 2 ORION
+ SG_ P0A10 : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A0E : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A0C : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A0B : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A0A : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A09 : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A08 : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A07 : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 901 DTC2: 2 ORION
+ SG_ P0A06 : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A05 : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0AA6 : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0560 : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ U0100 : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A9C : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A81 : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A02 : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A0F : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A0D : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0AC0 : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A04 : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0AFA : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A80 : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A12 : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ P0A1F : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 902 FailSafe_Statuses: 2 ORION
+ SG_ Input_Powersupply_Failsafe : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Thermistor_Bvalue_Table : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Charge_Interlock_Failsafe : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cell_Balancing : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Relay_Failsafe : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Currrent_Failsafe : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Voltage_Failsafe : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 537 TORQUE_MODE: 1 DEN
+ SG_ TORQUE_MODE : 0|8@1+ (1,0) [1|4] "" Vector__XXX
+
+BO_ 538 REGEN_MODE: 1 DEN
+ SG_ REGEN_MODE : 0|2@1+ (1,0) [1|4] "" Vector__XXX
+
+BO_ 806 SD_INTERPOSE: 1 CEN
+ SG_ SD_INTERPOSE : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 600 FL_Tyre: 8 EXP
+ SG_ FL_Tyre_8 : 56|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FL_Tyre_7 : 48|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FL_Tyre_6 : 40|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FL_Tyre_5 : 32|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FL_Tyre_4 : 24|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FL_Tyre_3 : 16|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FL_Tyre_2 : 8|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FL_Tyre_1 : 0|8@1+ (1,0) [-50|200] "" Vector__XXX
+
+BO_ 601 FR_Tyre: 8 EXP
+ SG_ FR_Tyre_8 : 56|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FR_Tyre_7 : 48|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FR_Tyre_6 : 40|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FR_Tyre_5 : 32|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FR_Tyre_4 : 24|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FR_Tyre_3 : 16|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FR_Tyre_2 : 8|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ FR_Tyre_1 : 0|8@1+ (1,0) [-50|200] "" Vector__XXX
+
+BO_ 602 RL_Tyre: 8 EXP
+ SG_ RL_Tyre_8 : 56|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RL_Tyre_7 : 48|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RL_Tyre_6 : 40|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RL_Tyre_5 : 32|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RL_Tyre_4 : 24|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RL_Tyre_3 : 16|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RL_Tyre_2 : 8|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RL_Tyre_1 : 0|8@1+ (1,0) [-50|200] "" Vector__XXX
+
+BO_ 603 RR_Tyre: 8 EXP
+ SG_ RR_Tyre_8 : 56|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RR_Tyre_7 : 48|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RR_Tyre_6 : 40|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RR_Tyre_5 : 32|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RR_Tyre_4 : 24|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RR_Tyre_3 : 16|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RR_Tyre_2 : 8|8@1+ (1,0) [-50|200] "" Vector__XXX
+ SG_ RR_Tyre_1 : 0|8@1+ (1,0) [-50|200] "" Vector__XXX
+
+BO_ 612 RL_Brake_Rotor: 8 EXP
+ SG_ RL_Brake_1 : 0|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ RL_Brake_2 : 16|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ RL_Brake_3 : 32|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ RL_Brake_4 : 48|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+
+BO_ 610 FL_Brake_Rotor: 8 EXP
+ SG_ FL_Brake_1 : 0|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ FL_Brake_2 : 16|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ FL_Brake_3 : 32|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ FL_Brake_4 : 48|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+
+BO_ 611 FR_Brake_Rotor: 8 EXP
+ SG_ FR_Brake_1 : 0|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ FR_Brake_2 : 16|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ FR_Brake_3 : 32|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ FR_Brake_4 : 48|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+
+BO_ 613 RR_Brake_Rotor: 8 EXP
+ SG_ RR_Brake_1 : 0|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ RR_Brake_2 : 16|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ RR_Brake_3 : 32|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+ SG_ RR_Brake_4 : 48|16@1+ (0.1,0) [0|6553] "C" Vector__XXX
+
+BO_ 807 SD_ACCU_INTERLOCK: 1 LVD
+ SG_ SD_ACCU_INTERLOCK : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 630 WSS: 8 EXP
+ SG_ FL_WSS : 0|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+ SG_ FR_WSS : 16|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+ SG_ RL_WSS : 32|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+ SG_ RR_WSS : 48|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+
+BO_ 614 Brake_Sensor_Internal_Temp: 4 EXP
+ SG_ FL_Brake_Internal_Temp : 0|8@1+ (1,0) [0|255] "C" Vector__XXX
+ SG_ FR_Brake_Internal_Temp : 8|8@1+ (1,0) [0|255] "C" Vector__XXX
+ SG_ RL_Brake_Internal_Temp : 16|8@1+ (1,0) [0|255] "C" Vector__XXX
+ SG_ RR_Brake_Internal_Temp : 24|8@1+ (1,0) [0|255] "C" Vector__XXX
+
+BO_ 809 SD_CHARGER_INTERLOCK: 1 CHG
+ SG_ SD_CHARGER_INTERLOCK : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 808 SD_CHARGER_INTERPOSE: 1 CHG
+ SG_ SD_CHARGER_INTERPOSE : 0|1@1+ (1,0) [0|1] "Good/Bad" Vector__XXX
+
+BO_ 621 SHOCK_TRAVEL: 8 EXP
+ SG_ FL_SHOCK : 0|16@1- (0.01,0) [-3275|3275] "mm" Vector__XXX
+ SG_ FR_SHOCK : 16|16@1- (0.01,0) [-3275|3275] "mm" Vector__XXX
+ SG_ RL_SHOCK : 32|16@1- (0.01,0) [-3275|3275] "mm" Vector__XXX
+ SG_ RR_SHOCK : 48|16@1- (0.01,0) [-3275|3275] "mm" Vector__XXX
+
+BO_ 640 STRAIN_GAGE: 2 EXP
+ SG_ STRESS : 0|16@1- (0.1,0) [-3275|3275] "MPa" Vector__XXX
+
+BO_ 641 RAD_TEMP_EM: 8 EXP
+ SG_ RAD_TEMP_EM : 0|8@1+ (1,0) [0|255] "C" Vector__XXX
+
+BO_ 642 RAD_TEMP_INV: 8 EXP
+ SG_ RAD_TEMP_INV : 0|8@1+ (1,0) [0|255] "C" Vector__XXX
+
+BO_ 650 MAX_TEENSY_TEMP: 8 DEN
+ SG_ MAX_TEENSY_TEMP : 0|16@1- (0.1,0) [-40|125] "C" Vector__XXX
+
+BO_ 651 DEN_TEENSY_TEMP: 8 DEN
+ SG_ DEN_TEENSY_TEMP : 0|16@1- (0.1,0) [-40|125] "C" Vector__XXX
+
+BO_ 652 PEN_TEENSY_TEMP: 8 PEN
+ SG_ PEN_TEENSY_TEMP : 0|16@1- (0.1,0) [-40|125] "C" Vector__XXX
+
+BO_ 653 CEN_TEENSY_TEMP: 8 CEN
+ SG_ CEN_TEENSY_TEMP : 0|16@1- (0.1,0) [-40|125] "C" Vector__XXX
+
+BO_ 654 LVD_TEENSY_TEMP: 8 LVD
+ SG_ LVD_TEENSY_TEMP : 0|16@1- (0.1,0) [-40|125] "C" Vector__XXX
+
+BO_ 655 DCDC_TEENSY_TEMP: 8 DCDC
+ SG_ DCDC_TEENSY_TEMP : 0|16@1- (0.1,0) [-40|125] "" Vector__XXX
+
+BO_ 656 CHG_TEENSY_TEMP: 8 CHG
+ SG_ CHG_TEENSY_TEMP : 0|16@1- (0.1,0) [-40|125] "" Vector__XXX
+
+BO_ 660 DCL_MODE: 1 PEN
+ SG_ DCL_MODE : 0|8@1- (1,0) [0|2] "" Vector__XXX
+
+BO_ 662 PEN_SEG_TEMP: 8 PEN
+ SG_ PEN_SEG_TEMP : 0|8@1+ (0.4,0) [0|100] "C" Vector__XXX
+
+BO_ 252 PRECHRG_RELAY: 8 LVD
+ SG_ PRECHRG_RELAY : 0|8@1+ (1,0) [0|4] "" Vector__XXX
+
+BO_ 663 ENERGY_PCT: 2 PEN
+ SG_ ENERGY_PCT : 0|16@1+ (0.1,0) [0|100] "%"  DEN
+
+BO_ 643 IMU_FRONT_A: 8 EXP
+ SG_ IMU_F_AX : 0|16@1+ (0.01,-40) [-40|40] "m/s2" Vector__XXX
+ SG_ IMU_F_AY : 16|16@1+ (0.01,-40) [-40|40] "m/s2" Vector__XXX
+ SG_ IMU_F_AZ : 32|16@1+ (0.01,-40) [-40|40] "m/s2" Vector__XXX
+
+BO_ 644 IMU_FRONT_G: 8 EXP
+ SG_ IMU_F_GX : 0|16@1+ (0.01,-250) [-250|250] "deg/s" Vector__XXX
+ SG_ IMU_F_GY : 16|16@1+ (0.01,-250) [-250|250] "deg/s" Vector__XXX
+ SG_ IMU_F_GZ : 32|16@1+ (0.01,-250) [-250|250] "deg/s" Vector__XXX
+
+BO_ 645 IMU_FRONT_ROLL: 8 EXP
+ SG_ IMU_F_ROLL : 0|16@1+ (0.01,-180) [-180|180] "deg" Vector__XXX
+ SG_ IMU_F_PITCH : 16|32@1+ (0.01,-180) [-180|180] "deg" Vector__XXX
+
+BO_ 646 IMU_REAR_A: 8 EXP
+ SG_ IMU_R_AX : 0|16@1+ (0.01,-40) [-40|40] "m/s2" Vector__XXX
+ SG_ IMU_R_AY : 16|16@1+ (0.01,-40) [-40|40] "m/s2" Vector__XXX
+ SG_ IMU_R_AZ : 32|16@1+ (0.01,-40) [-40|40] "m/s2" Vector__XXX
+
+BO_ 647 IMU_REAR_G: 8 EXP
+ SG_ IMU_R_GX : 0|16@1+ (0.01,-250) [-250|250] "deg/s" Vector__XXX
+ SG_ IMU_R_GY : 16|16@1+ (0.01,-250) [-250|250] "deg/s" Vector__XXX
+ SG_ IMU_R_GZ : 32|16@1+ (0.01,-250) [-250|250] "deg/s" Vector__XXX
+
+BO_ 648 IMU_REAR_ROLL: 8 EXP
+ SG_ IMU_R_ROLL : 0|16@1+ (0.01,-180) [-180|180] "deg" Vector__XXX
+ SG_ IMU_R_PITCH : 16|16@1+ (0.01,-180) [-180|180] "deg" Vector__XXX
+
+BO_ 631 WSSF: 8 DEN
+ SG_ FL_WSS_D : 0|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+ SG_ FR_WSS_D : 16|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+
+BO_ 632 WSSR: 8 REN
+ SG_ RR_WSS_R : 16|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+ SG_ RL_WSS_R : 0|16@1+ (0.1,0) [0|6553] "km/h" Vector__XXX
+
+BO_ 400 MOTEC_MENU: 8 MOTEC
+ SG_ MOTEC_MENU_NUMBER : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 25 HB_REN: 1 REN
+ SG_ HB_REN : 0|1@1+ (1,0) [0|1] "Off/On" Vector__XXX
+
+BO_ 1280 WM_DEVICE_VERSION: 8 BATRIUM
+ SG_ HARDWARE_VERSION : 0|16@1+ (1,0) [0|65000] "" Vector__XXX
+ SG_ FIRMWARE_VERSION : 16|16@1+ (1,0) [0|65000] "" Vector__XXX
+ SG_ DEVICE_SERIAL_NO : 32|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1281 WM_CELL_VOLT_LIMITS: 8 BATRIUM
+ SG_ MIN_CELL_VOLTAGE : 0|16@1+ (0.001,0) [0|6.5] "V" Vector__XXX
+ SG_ MAX_CELL_VOLTAGE : 16|16@1+ (0.001,0) [0|6.5] "V" Vector__XXX
+ SG_ AVG_CELL_VOLTAGE : 32|16@1+ (0.001,0) [0|6.5] "V" Vector__XXX
+ SG_ MIN_VOLT_CELL_NUM : 48|8@1+ (1,0) [0|250] "" Vector__XXX
+ SG_ MAX_VOLT_CELL_NUM : 56|8@1+ (1,0) [0|250] "" Vector__XXX
+
+BO_ 1282 WM_CELL_TEMP_LIMITS: 8 BATRIUM
+ SG_ MIN_CELL_TEMP_C : 0|8@1+ (1,-40) [-40|125] "C" Vector__XXX
+ SG_ MAX_CELL_TEMP_C : 8|8@1+ (1,-40) [-40|125] "C" Vector__XXX
+ SG_ AVG_CELL_TEMP_C : 16|8@1+ (1,-40) [-40|125] "C" Vector__XXX
+ SG_ MIN_TEMP_CELL_NUM : 24|8@1+ (1,0) [0|250] "" Vector__XXX
+ SG_ MAX_TEMP_CELL_NUM : 32|8@1+ (1,0) [0|250] "" Vector__XXX
+
+BO_ 1283 WM_BYPASS_SUMMARY: 8 BATRIUM
+ SG_ NUMBER_IN_BYPASS : 0|8@1+ (1,0) [0|250] "" Vector__XXX
+ SG_ NUMBER_IN_INITIAL_BYPASS : 8|8@1+ (1,0) [0|250] "" Vector__XXX
+ SG_ NUMBER_IN_FINAL_BYPASS : 16|8@1+ (1,0) [0|250] "" Vector__XXX
+
+BO_ 1284 WM_SHUNT_POWER: 8 BATRIUM
+ SG_ SHUNT_VOLTAGE : 0|16@1- (0.1,0) [-3276.8|3276.7] "V" Vector__XXX
+ SG_ SHUNT_AMPERES : 16|16@1- (0.1,0) [-350|350] "A" Vector__XXX
+ SG_ SHUNT_POWER : 32|16@1- (1,0) [-15000|15000] "10W" Vector__XXX
+
+BO_ 1285 WM_SHUNT_STATE: 8 BATRIUM
+ SG_ SOC_PCT : 0|16@1- (0.01,0) [-10|110] "%" Vector__XXX
+ SG_ SOH_PCT : 16|16@1- (0.01,0) [-40|125] "%" Vector__XXX
+ SG_ REMAINING_AH : 32|16@1+ (0.1,0) [0|1000] "Ah" Vector__XXX
+ SG_ NOMINAL_CAPACITY_AH : 48|16@1+ (0.1,0) [0|1000] "Ah" Vector__XXX
+
+BO_ 1286 WM_REMOTE_TARGETS: 8 BATRIUM
+ SG_ CHARGE_TARGET_VOLTAGE : 0|16@1+ (1,0) [0|65000] "" Vector__XXX
+ SG_ CHARGE_TARGET_AMP : 16|16@1+ (1,0) [0|65000] "" Vector__XXX
+ SG_ DISCHARGE_TARGET_VOLTAGE : 32|16@1+ (1,0) [0|65000] "" Vector__XXX
+ SG_ DISCHARGE_TARGET_AMP : 48|16@1+ (1,0) [0|65000] "" Vector__XXX
+
+BO_ 1287 WM_CONTROL_FLAGS: 8 BATRIUM
+ SG_ CRITICAL_FLAGS : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHARGE_FLAGS : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DISCHARGE_FLAGS : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ HEAT_FLAGS : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ COOL_FLAGS : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ CELL_BALANCING_FLAGS : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1 WM_CEN_CELL_VOLT_LIMITS: 8 CEN
+ SG_ MIN_CELL_VOLTAGE_CEN : 0|16@1+ (0.001,0) [0|6.5] "V" Vector__XXX
+ SG_ MAX_CELL_VOLTAGE_CEN : 16|16@1+ (0.001,0) [0|6.5] "V" Vector__XXX
+ SG_ AVG_CELL_VOLTAGE_CEN : 32|16@1+ (0.001,0) [0|6.5] "V" Vector__XXX
+ SG_ MIN_VOLT_CELL_NUM_CEN : 48|8@1+ (1,0) [0|250] "" Vector__XXX
+ SG_ MAX_VOLT_CELL_NUM_CEN : 56|8@1+ (1,0) [0|250] "" Vector__XXX
+
+BO_ 2 WM_CEN_SHUNT_POWER: 8 CEN
+ SG_ SHUNT_VOLTAGE_CEN : 0|16@1- (0.1,0) [-3276.8|3276.7] "V" Vector__XXX
+ SG_ SHUNT_AMPERES_CEN : 16|16@1- (0.1,0) [-350|350] "A" Vector__XXX
+ SG_ SHUNT_POWER_CEN : 32|16@1- (1,0) [-15000|15000] "10W" Vector__XXX
+
+BO_ 3 WM_CEN_SHUNT_STATE: 8 CEN
+ SG_ SOC_PCT_CEN : 0|16@1- (0.01,0) [-10|110] "%" Vector__XXX
+ SG_ SOH_PCT_CEN : 16|16@1- (0.01,0) [-40|125] "%" Vector__XXX
+ SG_ REMAINING_AH_CEN : 32|16@1+ (0.1,0) [0|1000] "Ah" Vector__XXX
+ SG_ NOMINAL_CAPACITY_AH_CEN : 48|16@1+ (0.1,0) [0|1000] "Ah" Vector__XXX
+
+BO_ 4 WM_CEN_CELL_TEMP_LIMITS: 8 CEN
+ SG_ MIN_CELL_TEMP_C_CEN : 0|8@1+ (1,-40) [-40|125] "C" Vector__XXX
+ SG_ MAX_CELL_TEMP_C_CEN : 8|8@1+ (1,-40) [-40|125] "C" Vector__XXX
+ SG_ AVG_CELL_TEMP_C_CEN : 16|8@1+ (1,-40) [-40|125] "C" Vector__XXX
+ SG_ MIN_TEMP_CELL_NUM_CEN : 24|8@1+ (1,0) [0|250] "" Vector__XXX
+ SG_ MAX_TEMP_CELL_NUM_CEN : 32|8@1+ (1,0) [0|250] "" Vector__XXX
+
+BO_ 5 WM_CEN_CONTROL_FLAGS: 8 CEN
+ SG_ CRITICAL_FLAGS_CEN : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHARGE_FLAGS_CEN : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DISCHARGE_FLAGS_CEN : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ HEAT_FLAGS_CEN : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ COOL_FLAGS_CEN : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ CELL_BALANCING_FLAGS_CEN : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 6 WM_CEN_BYPASS_SUMMARY: 8 CEN
+ SG_ NUMBER_IN_BYPASS_CEN : 0|8@1+ (1,0) [0|250] "" Vector__XXX
+ SG_ NUMBER_IN_INITIAL_BYPASS_CEN : 8|8@1+ (1,0) [0|250] "" Vector__XXX
+ SG_ NUMBER_IN_FINAL_BYPASS_CEN : 16|8@1+ (1,0) [0|250] "" Vector__XXX
+
+BO_ 7 WM_CEN_REMOTE_TARGETS: 8 CEN
+ SG_ CHARGE_TARGET_VOLTAGE_CEN : 0|16@1+ (1,0) [0|65000] "" Vector__XXX
+ SG_ CHARGE_TARGET_AMP_CEN : 16|16@1+ (1,0) [0|65000] "" Vector__XXX
+ SG_ DISCHARGE_TARGET_VOLTAGE_CEN : 32|16@1+ (1,0) [0|65000] "" Vector__XXX
+ SG_ DISCHARGE_TARGET_AMP_CEN : 48|16@1+ (1,0) [0|65000] "" Vector__XXX
+
+BO_ 29 HB_TEN: 8 EXP
+ SG_ HB_TEN : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2550588916 CHARGER_COMMAND: 8 CHARGER_PCB
+ SG_ CHARGER_MAX_CHARGE_VOLTAGE : 7|16@0+ (0.1,0) [0|453.6] "V"  CHARGER
+ SG_ CHARGER_MAX_CHARGE_CURRENT : 23|16@0+ (0.1,0) [0|180] "A"  CHARGER
+ SG_ CHARGER_CONTROL : 39|8@0+ (1,0) [0|2] "Control"  CHARGER
+
+BO_ 2566869221 CHARGER_STATUS: 8 CHARGER
+ SG_ CHARGER_OUTPUT_VOLTAGE : 7|16@0+ (0.1,0) [0|453.6] "V"  CHARGER_PCB
+ SG_ CHARGER_OUTPUT_CURRENT : 23|16@0+ (0.1,0) [0|180] "A"  CHARGER_PCB
+ SG_ CHARGER_HW_FAILURE : 32|1@1+ (1,0) [0|1] "Good/Bad"  CHARGER_PCB
+ SG_ CHARGER_OVERTEMP : 33|1@1+ (1,0) [0|1] "Good/Bad"  CHARGER_PCB
+ SG_ CHARGER_INPUT_VOLTAGE_FAULT : 34|1@1+ (1,0) [0|1] "Good/Bad"  CHARGER_PCB
+ SG_ CHARGER_START_STATE : 35|1@1+ (1,0) [0|1] "Good/Bad"  CHARGER_PCB
+ SG_ CHARGER_COMM_TIMEOUT : 36|1@1+ (1,0) [0|1] "Good/Bad"  CHARGER_PCB
+ SG_ CHARGER_INPUT_VOLTAGE : 47|16@0+ (0.1,0) [0|453.6] "V"  LVD
+ SG_ CHARGER_TEMPERATURE : 56|8@1+ (1,-40) [-40|215] "C"  CHARGER_PCB
+
+BO_ 550 TB_TEMP_WARN: 8 CEN
+ SG_ TB_TEMP_WARN : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+
+
+CM_ BU_ CHARGER_PCB "Charger Control PCB";
+CM_ BU_ CHARGER "On-board Charger";
+CM_ BO_ 10 "Y";
+CM_ BO_ 512 "Y";
+CM_ BO_ 533 "Y";
+CM_ BO_ 14 "Y";
+CM_ BO_ 15 "Y";
+CM_ BO_ 517 "Y";
+CM_ BO_ 518 "Y";
+CM_ BO_ 519 "Y";
+CM_ BO_ 536 "Y";
+CM_ SG_ 536 MOTEC_MENU_ITEM "DEN dash menu: index of the item the cursor is on, 0 = first item. The menu runs on the DEN; the C125 only draws it.";
+CM_ SG_ 536 MOTEC_MENU_EDIT "DEN dash menu: 1 while the item under the cursor is being edited (encoder changes MOTEC_MENU_VALUE, a press confirms).";
+CM_ SG_ 536 MOTEC_MENU_VALUE "DEN dash menu: value to show for the item under the cursor - the pending value while editing, otherwise the value in use.";
+CM_ BO_ 11 "Y";
+CM_ BO_ 522 "Y";
+CM_ BO_ 524 "Y";
+CM_ BO_ 525 "Y";
+CM_ BO_ 526 "Y";
+CM_ BO_ 527 "Y";
+CM_ BO_ 528 "Y";
+CM_ BO_ 532 "Y";
+CM_ BO_ 264 "Y";
+CM_ BO_ 279 "Y";
+CM_ BO_ 280 "Y";
+CM_ BO_ 284 "Y";
+CM_ BO_ 540 "Y";
+CM_ BO_ 20 "Y";
+CM_ BO_ 21 "Y";
+CM_ BO_ 23 "Y";
+CM_ BO_ 24 "Y";
+CM_ BO_ 26 "Y";
+CM_ BO_ 285 "Y";
+CM_ BO_ 12 "Y";
+CM_ BO_ 13 "Y";
+CM_ BO_ 542 "Y";
+CM_ BO_ 541 "Y";
+CM_ BO_ 250 "Y
+";
+CM_ BO_ 251 "Y";
+CM_ BO_ 305 "Y";
+CM_ BO_ 1001 "Y";
+CM_ BO_ 1002 "Y";
+CM_ BO_ 1003 "Y";
+CM_ BO_ 1004 "Y";
+CM_ BO_ 1005 "Y";
+CM_ BO_ 1006 "Y";
+CM_ BO_ 1007 "Y";
+CM_ BO_ 1008 "Y";
+CM_ BO_ 1009 "Y";
+CM_ BO_ 27 "Y";
+CM_ BO_ 2550173648 "Y";
+CM_ BO_ 249 "Y";
+CM_ BO_ 1211 "Y";
+CM_ BO_ 1212 "Y";
+CM_ BO_ 1213 "Y";
+CM_ BO_ 1214 "Y";
+CM_ BO_ 1215 "Y";
+CM_ BO_ 1216 "Y";
+CM_ BO_ 1217 "Y";
+CM_ BO_ 1218 "Y";
+CM_ BO_ 1219 "Y";
+CM_ BO_ 2550255759 "Y";
+CM_ BO_ 192 "Y";
+CM_ BO_ 514 "Y";
+CM_ BO_ 800 "Y";
+CM_ BO_ 802 "Y";
+CM_ BO_ 801 "Y";
+CM_ BO_ 803 "Y";
+CM_ BO_ 804 "Y";
+CM_ BO_ 805 "Y";
+CM_ BO_ 274 "Y";
+CM_ BO_ 28 "Y";
+CM_ BO_ 620 "Y";
+CM_ BO_ 900 "Y";
+CM_ BO_ 901 "Y";
+CM_ BO_ 902 "Y";
+CM_ BO_ 537 "Y
+";
+CM_ SG_ 537 TORQUE_MODE "Set from the DEN dash menu, saved in DEN EEPROM. 8 bits: the old 2-bit field could not hold mode 4.";
+CM_ BO_ 538 "Y
+";
+CM_ BO_ 806 "Y";
+CM_ BO_ 807 "Y";
+CM_ BO_ 809 "Y";
+CM_ BO_ 808 "Y";
+CM_ SG_ 252 PRECHRG_RELAY "State";
+CM_ BO_ 1280 "Batrium WatchMon. Standard 11-bit ID - confirmed on the bus 2026-10-07 with a PEN decode and a Kvaser trace. The WatchMon Native 2.0 PDF v1.0 says extended, but this unit does not send extended frames. Do not mark it extended.";
+CM_ BO_ 1281 "Batrium WatchMon. Standard 11-bit ID - confirmed on the bus 2026-10-07 with a PEN decode and a Kvaser trace. The WatchMon Native 2.0 PDF v1.0 says extended, but this unit does not send extended frames. Do not mark it extended.";
+CM_ BO_ 1282 "Batrium WatchMon. Standard 11-bit ID - confirmed on the bus 2026-10-07 with a PEN decode and a Kvaser trace. The WatchMon Native 2.0 PDF v1.0 says extended, but this unit does not send extended frames. Do not mark it extended.";
+CM_ BO_ 1283 "Batrium WatchMon. Standard 11-bit ID - confirmed on the bus 2026-10-07 with a PEN decode and a Kvaser trace. The WatchMon Native 2.0 PDF v1.0 says extended, but this unit does not send extended frames. Do not mark it extended.";
+CM_ BO_ 1284 "Batrium WatchMon. Standard 11-bit ID - confirmed on the bus 2026-10-07 with a PEN decode and a Kvaser trace. The WatchMon Native 2.0 PDF v1.0 says extended, but this unit does not send extended frames. Do not mark it extended.";
+CM_ BO_ 1285 "Batrium WatchMon. Standard 11-bit ID - confirmed on the bus 2026-10-07 with a PEN decode and a Kvaser trace. The WatchMon Native 2.0 PDF v1.0 says extended, but this unit does not send extended frames. Do not mark it extended.";
+CM_ BO_ 1286 "Batrium WatchMon. Standard 11-bit ID - confirmed on the bus 2026-10-07 with a PEN decode and a Kvaser trace. The WatchMon Native 2.0 PDF v1.0 says extended, but this unit does not send extended frames. Do not mark it extended.";
+CM_ BO_ 1287 "Batrium WatchMon. Standard 11-bit ID - confirmed on the bus 2026-10-07 with a PEN decode and a Kvaser trace. The WatchMon Native 2.0 PDF v1.0 says extended, but this unit does not send extended frames. Do not mark it extended.";
+CM_ BO_ 1 "CEN rebroadcast of Batrium 0x501 WM_CELL_VOLT_LIMITS for the C125. Same layout and scaling as the source.";
+CM_ BO_ 2 "CEN rebroadcast of Batrium 0x504 WM_SHUNT_POWER for the C125. Same layout and scaling as the source.";
+CM_ BO_ 3 "CEN rebroadcast of Batrium 0x505 WM_SHUNT_STATE for the C125. Same layout and scaling as the source.";
+CM_ BO_ 4 "CEN rebroadcast of Batrium 0x502 WM_CELL_TEMP_LIMITS for the C125. Same layout and scaling as the source.";
+CM_ BO_ 5 "CEN rebroadcast of Batrium 0x507 WM_CONTROL_FLAGS for the C125. Same layout and scaling as the source.";
+CM_ BO_ 6 "CEN rebroadcast of Batrium 0x503 WM_BYPASS_SUMMARY for the C125. Same layout and scaling as the source.";
+CM_ BO_ 7 "CEN rebroadcast of Batrium 0x506 WM_REMOTE_TARGETS for the C125. Same layout and scaling as the source.";
+CM_ BO_ 2550588916 "Charger maximum voltage, maximum current and start/stop command";
+CM_ BO_ 2566869221 "Charger output voltage, output current and charger status flags";
+CM_ BO_ 550 "High/low warn when TB max cell temp is at a value programmed on the CEN";
+
